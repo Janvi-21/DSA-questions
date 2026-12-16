@@ -36,3 +36,10 @@
 	<li><code>1 &lt;= nums.length &lt;= 5 * 10<sup>4</sup></code></li>
 	<li><code>-2<sup>31</sup> &lt;= nums[i] &lt;= 2<sup>31</sup> - 1</code></li>
 </ul>
+
+
+====================== solution =====================
+
+orginial solution caused the overflow and hence  I used 2LL instead of 2.
+
+This is important because 2 * arr[right] can cause integer overflow when values are large.
