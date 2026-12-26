@@ -6,9 +6,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Janvi-21/DSA-questions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Janvi-21/DSA-questions/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0238-product-of-array-except-self](https://github.com/Janvi-21/DSA-questions/tree/master/0238-product-of-array-except-self) |
 ## Binary Search
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Janvi-21/DSA-questions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Janvi-21/DSA-questions/tree/master/0081-search-in-rotated-sorted-array-ii) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/Janvi-21/DSA-questions/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
