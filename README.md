@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Janvi-21/DSA-questions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/Janvi-21/DSA-questions/tree/master/0049-group-anagrams) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Janvi-21/DSA-questions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Janvi-21/DSA-questions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## String
 |  |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Janvi-21/DSA-questions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/Janvi-21/DSA-questions/tree/master/0014-longest-common-prefix) |
 | [0049-group-anagrams](https://github.com/Janvi-21/DSA-questions/tree/master/0049-group-anagrams) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Janvi-21/DSA-questions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Janvi-21/DSA-questions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/Janvi-21/DSA-questions/tree/master/3894-traffic-signal-color) |
 ## Sorting
